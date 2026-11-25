@@ -1,0 +1,6 @@
+aiohttp
+pytest
+pytest-aiohttp
+pytest-asyncio
+pytest-cov
+allure-pytest
